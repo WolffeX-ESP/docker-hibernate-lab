@@ -13,6 +13,7 @@ Acceso a datos con **Java 21**, **Hibernate 6** (JPA / Jakarta Persistence) y **
 [![Adminer](https://img.shields.io/badge/Adminer-latest-2BB389?style=flat-square)](https://www.adminer.org/)
 [![JUnit 5](https://img.shields.io/badge/JUnit-5.11-25A162?style=flat-square&logo=junit5)](https://junit.org/junit5/)
 [![SLF4J](https://img.shields.io/badge/SLF4J-2.0.16-0F1E1E?style=flat-square)](https://www.slf4j/)
+[![CI - Hibernate & Docker Tests](https://github.com/WolffeX-ESP/docker-hibernate-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/WolffeX-ESP/docker-hibernate-lab/actions/workflows/ci.yml)
 
 ---
 
@@ -248,4 +249,4 @@ Desarrollado por **Iván Crespo Martín** — [WolffeX-ESP](https://github.com/W
 
 ## Licencia
 
-Este proyecto es un laboratorio educativo de Hibernate/JPA con PostgreSQL y Docker. Consulta el repositorio para la licencia aplicable.
+Este proyecto está bajo la licencia **MIT**. Consulta el archivo [LICENSE](LICENSE) para más detalles.
