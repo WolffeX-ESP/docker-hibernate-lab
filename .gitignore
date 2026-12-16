@@ -1,0 +1,6 @@
+target/
+postgres_data/
+.env
+*.log
+.idea/
+*.iml
